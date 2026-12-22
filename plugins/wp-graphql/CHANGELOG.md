@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.33.0](https://github.com/wp-graphql/wp-graphql/compare/wp-graphql/v2.32.0...wp-graphql/v2.33.0) (2026-12-22)
+
+
+### New Features
+
+* **deps:** bump the npm-prod-minor-patch group with 4 updates ([#4853](https://github.com/wp-graphql/wp-graphql/issues/4853)) ([d95042c](https://github.com/wp-graphql/wp-graphql/commit/d95042c44ee0d7ec891b68d2114d627512e54a75))
+
 ## [2.32.0](https://github.com/wp-graphql/wp-graphql/compare/wp-graphql/v2.31.0...wp-graphql/v2.32.0) (2026-12-18)
 
 
